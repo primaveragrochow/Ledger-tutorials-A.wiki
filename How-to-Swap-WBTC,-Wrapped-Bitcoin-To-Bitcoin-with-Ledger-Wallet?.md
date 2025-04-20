@@ -1,6 +1,8 @@
-If you have coins that you’d like to move across networks on your Ledger wallet, SushiSwap allows swapping over 400 tokens to trade at your fingertips. 
+Swapping your Wrapped Bitcoin (WBTC) to Bitcoin with your Ledger wallet is quick and easy.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfGFERB5tFNIz1Hwl2UrsYjUFVBGwAfWQkRrOfY9lMOzPvHLdiAYuNaVdl6pj1vCcmCD_uOcmQ2QnBMpoTJEmLtcCPkOclejSWjtjE33iE0gSx7MYPU3Nci_P6u0t1LAFf_GzxI4jEHKYtLijEW-JA?key=z0cQZ-wkAejvMo4IVzGQOKLb)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfM0cfaOAEumYDy52LBiQFPVLRWAQnQpfuEpftZUQwZxlU_drl71yAInEiJYiW3q6_gykh4CiFLQHf33Xin3j1NZd4btG1OHzuekDm1txeEYFPYnM9FL3WpMycAyMsLPJfpkV7z5Lqm0qCeIfqyihg?key=_BHA4Udz6QNlIvPc2TO7Ms7J)
+
+Ledger Live allows you to swap one coin for another coin, to help users protect assets from volatility, and diversify their portfolios. Through the Ledger Live app, you can swap one token for another without using fiat currencies.
 
 **Please download the last update of Ledger Live Application:**
 --------------------------------------------------------------
@@ -11,63 +13,29 @@ If you have coins that you’d like to move across networks on your Ledger walle
 
 ### [3.Ledger Live for Android](https://bither.org/download.ledger.com/ledger-live-desktop-android.apk)
 
-**This article guide describes how you can easily move your coins between networks on Ledger device using the SushiSwap bridge,**
-
 ### Before you start
 
-* Update the firmware of your Ledger device.
-* Install the Ethereum app on your Ledger device. If already installed, update it to the latest version.
-* Install the MetaMask extension on your browser. (we recommend Google Chrome)
+* Update your Ledger device to the latest firmware.
+* Update the Ledger Live app to the latest firmware.
+* Install the assets app that you want to swap, along with the Exchange app on your Ledger device from the My Manage > App Catalog. In this case, install Ethereum, Bitcoin, and the Exchange app on your Ledger device.
 
-### Connecting your Ledger device to MetaMask
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc-MNU1gQb6o-FJrxC9RVIMheIEmoxjitSplRVubhow_6KkHALrJbnqXWqyYSmH7bV15MyBK6XvFFxY_wlhU0nTqliT5x4BxsbbQeOL19mFUQaBy1AvBe-yjPnDkelv95BzWDDOiBMDVFFTBW8RK3A?key=_BHA4Udz6QNlIvPc2TO7Ms7J)
 
-* Download and install the MetaMask extension in your browser from the [**MetaMask website**](https://metamask.io/) on your computer. (we recommend Google Chrome)
+### Here’s how to swap Wrapped Bitcoin to Bitcoin.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeSyNtnkSMPTq_2ZJme8zGt4vfGIDVr8R8Ko1elQ2-FAEV5vAG4kqnkSOzV8-W6Gb7IVYwDNgr9ZOIHGOvQNHCmbyz03k0tphHw3QoqMEHyVqX-5zSFf9SyS6MYzupeVaSQWfvnr_-UvsQKqQnslQ?key=z0cQZ-wkAejvMo4IVzGQOKLb)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfZKrZRw88Yq8BZaZKnIoh30nfWaMAGc1nSKKlDdwMmiDLuY1-o8_5W5IEjG1-S6jh7EjCv9UKLeW1a_sT_bw4djeEEcSm5aa7fAlKZcbrSOQ__JljcHbDEeD6J8vUBpBiD2p_e-gJJBgvggjxnBA?key=_BHA4Udz6QNlIvPc2TO7Ms7J)
 
-* Open the MetaMask extension and create a new MetaMask account.
-* Once you’ve created a new account, Click on your profile icon.
-* Select Connect to Hardware Wallet to connect Ledger Ethereum account to MetaMask.
-* Choose Ledger.
+* Open the Ledger Live app
+* Navigate to the swap section.
+* On the Exchange page, select the accounts that you want to swap. Which is Wrapped Bitcoin —- Bitcoin
+* Enter the desired amount.
+* Review the exchange amount and fees. If everything looks good, then click on Exchange.
+* Connect and unlock your Ledger device. Open the Exchange app on your Ledger device.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdHmRF6rFvGhkS19PBNytiOPnDmMwIO6R_dSeGuKChrvaObmC9f1jg4b4ttS6EfSa1M7sEXqSTyfgABpbju3QGzXlCREKdV0eyzusy0Z9FSaw0bEjS6EOAdLl-molNVU-D3syhwYtR4EbCGTppz7PI?key=z0cQZ-wkAejvMo4IVzGQOKLb)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdkVxVU0v1WjILLFugyhC4TtsMhfbUf-AwPZfYkJax8LlIYhIDnRVx4lEcy5fOexffzYlxw3gavV9g-giiuj1Bp4G5L8Y1_y-lychX4wC4PbiUOV5ewYinUmdBO3mMdhIX3EC-IlvaljLXUfcEefAM?key=_BHA4Udz6QNlIvPc2TO7Ms7J)
 
-* Plug your Ledger device into your computer and open the Ethereum (ETH) app on your device by navigating to the Ethereum icon and pressing both buttons simultaneously. Wait till your Ledger device displays Application is ready.
-* Click Continue on MetaMask and wait for it to recognize your Ledger device.
+* Verify and confirm the transaction on your Ledger device. If everything looks good, sign the transaction.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe7sbnAFLcAizzKkEDfJQmPJhT-2cgqzqaBTSXWr6PkpkNX0HUnp9MBXA6TWuzmOg3vx0PjR7iCjxidjiU5KaIfKO6QfUO4BA69ZEibxgVOI4EMeQkEWMXEOaypzczAAF6t5N8oAiHQfNcZhGzJwN8?key=z0cQZ-wkAejvMo4IVzGQOKLb)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeQUOdaIUkcl8QuePH7J54xTVQ9_8cab-FA8gVuGy8Ctg7FMHW2Ypo6Lh4D7FsM5vUDytBSA5YmfSmcobM8gS0S-evsLxjV1Q-G6syHt3dIO7Jdf1ntApIRhNnK-J_CEtnDD9KNuve8Nb-X_zndy0s?key=_BHA4Udz6QNlIvPc2TO7Ms7J)
 
-* A list of account addresses will appear, select an account with an available ETH balance by ticking the box. then click Unlock.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcZNOEXaSNiRvhCdHNQJ1i05tNT0jA0j5vMAfzpcG_wk4CYBJRiJfpmijvF_ekIHxSVWeAlWYbk-MD174hdWgK6XkXtB-pKTb46USVebEVWxGcvXl_W6V_gk-L5qlkwlHmVX8iWmrg_uafQBeUO5zU?key=z0cQZ-wkAejvMo4IVzGQOKLb)
-
-* Your Ledger ETH balance will appear in MetaMask.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfvdwmdp_WE-um0aF6oVJo4jDJqDiAuq-oOQ-3HM7Tq2dhEm6xx96PFlS5S5YRKdFLJghbUzkBp1R5MxCkzRNtgdAoOvcP8VohfvSHd3xF_Slj87JWgRNlTJQsCAuejTVzSmKyF1fMVJjbhUl4ggMQ?key=z0cQZ-wkAejvMo4IVzGQOKLb)
-
-### Interacting with Sushiswap using Ledger
-
-* Go to [**SushiSwap website**](https://www.sushi.com/).
-* Click on Enter app at top of the page.
-* Choose Connect Wallet.
-* Select MetaMask.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeFDgEH9w5vJl817KCWXqobT3Zk85JZod48pB_2h4VSR119p6GQGOCDbWMSnBastOaB0FG-5EaHQOAz9ssPehsyZRWpOF5q7eaxCCPtPFl6T3h_uPiYfU_OmI9Vmwp8OzVNKGL2QUr2n3lOnT6lR7E?key=z0cQZ-wkAejvMo4IVzGQOKLb)
-
-* Wait for MetaMask to pop up asking to approve a connection to Sushiswap. Approve the connection.
-* Go to explore and click on Swap.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdBxaqKLhJfJRkvPaeRZz-0rFwtHpQG3U0MMp_-Tc09mmUOzyNWitZRqsjEj5LN9lsM1ruPCz88dIpS6EVP0QkPw3QX36rBqg8D-m1pdP97tsFdoA_Qi3tqtHeg8YnqhCA4l3rBXm3rz2GpHydfmLU?key=z0cQZ-wkAejvMo4IVzGQOKLb)
-
-* Choose the asset you want to swap and enter the value. Choose the asset you want to receive in return for your swapped coins and click on Swap.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcfuU_VIvC5xFtLZjz21flXtfmfOEaMCCLJu-tp-nbY4rm123pXb72cvB5hpq97mua-HvC5wrYP7FC5WYXDKFzE-vDr1mRtr4ZnBkOxg3Vt9nTiragTao4tg0b2GvAf1IrLdVf3IpnowOpy1Hx4udY?key=z0cQZ-wkAejvMo4IVzGQOKLb)
-
-* MetaMask will pop up asking you to authorize the process. Approve it on MetaMask.
-* Check your Ledger device and verify the transaction. If everything looks good, Accept the transaction.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdTJ3BbGuYMfWN3ko5QmGR73X0wowYTfslfXmzyZ1YAe0MM-4MEaZQdwyikXBMrsanN8TK4x-bjABoZuBNf4HirOODEQduAHigmY1y058_ApFOoYY_sJnm0dYkzI1exKp5G0ZTrFVuqQemfFJrM0wU?key=z0cQZ-wkAejvMo4IVzGQOKLb)
-
-* Now you have successfully swapped coins on your Ledger device on SushiSwap.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcqH9aNKHhoma0rBnNgz98fyu0yR6ZegNn_azfa1aNLG2N0es_GDxR_JsZNmzdALJndgWHnv10yx9diZNxqVEjhJUUoZD85EnRNKwxkYJGX5cD6GtsplFp86fBSQQ-SLUv1G1YRGHwix0nWcM2CIOQ?key=z0cQZ-wkAejvMo4IVzGQOKLb)
+* You have successfully swapped your Wrapped Bitcoin to Bitcoin. Keep in mind that it may take up to an hour before you receive your Bitcoin in your Ledger Bitcoin account.
